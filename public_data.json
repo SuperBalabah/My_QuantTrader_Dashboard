@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-09 01:29:01 (TST)",
+  "updated_at": "2026-12-10 02:53:02 (TST)",
   "market": "🇹🇼 純台股實戰量化交易系統 (100萬虛擬帳戶檔)",
   "status": "OPERATIONAL_VERIFIED",
   "window_mode_label": "🏆 實戰決策下單時段 (13:15 / 14:00)",
   "is_decision_window": true,
   "virtual_account_1m": {
     "start_date": "2026-08-03",
-    "start_date_label": "2026/08/03 啟動 (實戰第 129 天)",
+    "start_date_label": "2026/08/03 啟動 (實戰第 130 天)",
     "initial": 1000000.0,
-    "current_equity": 1029487.98,
-    "net_profit": 29487.98,
+    "current_equity": 1029536.91,
+    "net_profit": 29536.91,
     "roi": 2.95,
     "day1_fee": 598.5,
     "annualized_roi": 2.95,
@@ -18,13 +18,13 @@
     "sortino_ratio": 0.57,
     "ann_calmar_ratio": 0.72,
     "cum_calmar_ratio": 1.38,
-    "defense_cash_total": 326983.91,
-    "withdraw_cash_pool": 25153.18,
+    "defense_cash_total": 326999.46,
+    "withdraw_cash_pool": 25154.37,
     "short_cash_base": 300000.0,
-    "short_cash_current": 301830.74,
-    "short_cash_interest": 1830.74,
+    "short_cash_current": 301845.08,
+    "short_cash_interest": 1845.08,
     "long_stock_val": 0.0,
-    "long_unspent_cash": 702504.06
+    "long_unspent_cash": 702537.45
   },
   "audited_in_sample_metrics": {
     "period": "2018-2024 (7年訓練集對照)",
@@ -42,7 +42,7 @@
       "name": "元大高息低波",
       "weight": "35%",
       "entry_price": 59.68,
-      "price": 58.9,
+      "price": 59.4,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -57,7 +57,7 @@
       "name": "富邦台50",
       "weight": "25%",
       "entry_price": 228.81,
-      "price": 206.3,
+      "price": 205.8,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -72,7 +72,7 @@
       "name": "國泰高股息",
       "weight": "25%",
       "entry_price": 30.38,
-      "price": 28.38,
+      "price": 28.5,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -87,7 +87,7 @@
       "name": "台積電",
       "weight": "15%",
       "entry_price": 2363.04,
-      "price": 2140.0,
+      "price": 2130.0,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -157,8 +157,8 @@
     },
     {
       "date": "2026-08-13",
-      "equity": 1018528.21,
-      "stock_val": 718385.59,
+      "equity": 1018528.22,
+      "stock_val": 718385.6,
       "short_cash": 300142.63,
       "withdraw_cash": 0.0
     },
@@ -171,8 +171,8 @@
     },
     {
       "date": "2026-08-17",
-      "equity": 1014816.27,
-      "stock_val": 714616.58,
+      "equity": 1014816.28,
+      "stock_val": 714616.59,
       "short_cash": 300199.69,
       "withdraw_cash": 0.0
     },
@@ -707,6 +707,13 @@
       "stock_val": 702437.28,
       "short_cash": 301802.04,
       "withdraw_cash": 25150.79
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 1029439.04,
+      "stock_val": 702470.67,
+      "short_cash": 301816.39,
+      "withdraw_cash": 25151.98
     }
   ],
   "recent_trades": [
