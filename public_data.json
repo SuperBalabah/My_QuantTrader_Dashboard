@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 09:46:18 (TST)",
+  "updated_at": "2026-12-16 23:56:05 (TST)",
   "market": "🇹🇼 純台股實戰量化交易系統 (100萬虛擬帳戶檔)",
   "status": "OPERATIONAL_VERIFIED",
   "window_mode_label": "🏆 實戰決策下單時段 (13:15 / 14:00)",
@@ -14,8 +14,8 @@
     "day1_fee": 598.5,
     "annualized_roi": 2.98,
     "mdd": -11.72,
-    "sharpe_ratio": 0.58,
-    "sortino_ratio": 0.61,
+    "sharpe_ratio": 0.57,
+    "sortino_ratio": 0.59,
     "ann_calmar_ratio": 0.71,
     "cum_calmar_ratio": 1.38,
     "defense_cash_total": 327086.98,
@@ -42,7 +42,7 @@
       "name": "元大高息低波",
       "weight": "35%",
       "entry_price": 59.68,
-      "price": 57.7,
+      "price": 58.6,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -57,7 +57,7 @@
       "name": "富邦台50",
       "weight": "25%",
       "entry_price": 228.81,
-      "price": 185.3,
+      "price": 194.25,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -72,7 +72,7 @@
       "name": "國泰高股息",
       "weight": "25%",
       "entry_price": 30.38,
-      "price": 26.03,
+      "price": 27.23,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -87,7 +87,7 @@
       "name": "台積電",
       "weight": "15%",
       "entry_price": 2355.24,
-      "price": 1965.0,
+      "price": 2020.0,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -157,8 +157,8 @@
     },
     {
       "date": "2026-08-13",
-      "equity": 1018518.97,
-      "stock_val": 718376.35,
+      "equity": 1018518.96,
+      "stock_val": 718376.34,
       "short_cash": 300142.63,
       "withdraw_cash": 0.0
     },
@@ -171,8 +171,8 @@
     },
     {
       "date": "2026-08-17",
-      "equity": 1014812.17,
-      "stock_val": 714612.48,
+      "equity": 1014812.16,
+      "stock_val": 714612.47,
       "short_cash": 300199.69,
       "withdraw_cash": 0.0
     },
@@ -706,7 +706,7 @@
       "equity": 1029384.37,
       "stock_val": 702437.28,
       "short_cash": 301802.04,
-      "withdraw_cash": 25145.04
+      "withdraw_cash": 25145.05
     },
     {
       "date": "2026-12-08",
@@ -742,6 +742,13 @@
       "stock_val": 702671.03,
       "short_cash": 301902.47,
       "withdraw_cash": 25153.41
+    },
+    {
+      "date": "2026-12-15",
+      "equity": 1029775.87,
+      "stock_val": 702704.43,
+      "short_cash": 301916.82,
+      "withdraw_cash": 25154.61
     },
     {
       "date": "2026-12-16",
