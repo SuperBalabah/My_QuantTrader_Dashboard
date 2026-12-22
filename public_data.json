@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 20:37:26 (TST)",
+  "updated_at": "2026-12-22 21:14:12 (TST)",
   "market": "🇹🇼 純台股實戰量化交易系統 (100萬虛擬帳戶檔)",
   "status": "OPERATIONAL_VERIFIED",
   "window_mode_label": "🏆 實戰決策下單時段 (13:15 / 14:00)",
@@ -122,8 +122,8 @@
     },
     {
       "date": "2026-08-06",
-      "equity": 1004420.37,
-      "stock_val": 704377.59,
+      "equity": 1004420.39,
+      "stock_val": 704377.6,
       "short_cash": 300042.78,
       "withdraw_cash": 0.0
     },
@@ -136,8 +136,8 @@
     },
     {
       "date": "2026-08-10",
-      "equity": 1010356.57,
-      "stock_val": 710256.74,
+      "equity": 1010356.56,
+      "stock_val": 710256.73,
       "short_cash": 300099.83,
       "withdraw_cash": 0.0
     },
@@ -171,15 +171,15 @@
     },
     {
       "date": "2026-08-17",
-      "equity": 1014812.08,
-      "stock_val": 714612.38,
+      "equity": 1014812.09,
+      "stock_val": 714612.39,
       "short_cash": 300199.69,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-18",
-      "equity": 1009445.52,
-      "stock_val": 709231.56,
+      "equity": 1009445.51,
+      "stock_val": 709231.55,
       "short_cash": 300213.96,
       "withdraw_cash": 0.0
     },
@@ -192,29 +192,29 @@
     },
     {
       "date": "2026-08-20",
-      "equity": 1006484.36,
-      "stock_val": 704693.01,
+      "equity": 1006484.35,
+      "stock_val": 704693.0,
       "short_cash": 300242.5,
       "withdraw_cash": 1548.85
     },
     {
       "date": "2026-08-21",
-      "equity": 1010734.88,
-      "stock_val": 708929.18,
+      "equity": 1010734.89,
+      "stock_val": 708929.19,
       "short_cash": 300256.77,
       "withdraw_cash": 1548.93
     },
     {
       "date": "2026-08-24",
-      "equity": 1007843.63,
-      "stock_val": 705994.89,
+      "equity": 1007843.61,
+      "stock_val": 705994.88,
       "short_cash": 300299.59,
       "withdraw_cash": 1549.15
     },
     {
       "date": "2026-08-25",
-      "equity": 1007230.61,
-      "stock_val": 704273.6,
+      "equity": 1007230.62,
+      "stock_val": 704273.61,
       "short_cash": 300313.87,
       "withdraw_cash": 2643.14
     },
@@ -227,8 +227,8 @@
     },
     {
       "date": "2026-08-27",
-      "equity": 1007528.92,
-      "stock_val": 704543.11,
+      "equity": 1007528.93,
+      "stock_val": 704543.12,
       "short_cash": 300342.41,
       "withdraw_cash": 2643.39
     },
@@ -269,15 +269,15 @@
     },
     {
       "date": "2026-09-04",
-      "equity": 1015219.64,
-      "stock_val": 712118.6,
+      "equity": 1015219.65,
+      "stock_val": 712118.61,
       "short_cash": 300456.64,
       "withdraw_cash": 2644.4
     },
     {
       "date": "2026-09-07",
-      "equity": 1017499.29,
-      "stock_val": 714355.03,
+      "equity": 1017499.3,
+      "stock_val": 714355.04,
       "short_cash": 300499.49,
       "withdraw_cash": 2644.78
     },
@@ -304,15 +304,15 @@
     },
     {
       "date": "2026-09-11",
-      "equity": 1017046.52,
-      "stock_val": 713844.62,
+      "equity": 1017046.53,
+      "stock_val": 713844.63,
       "short_cash": 300556.62,
       "withdraw_cash": 2645.28
     },
     {
       "date": "2026-09-14",
-      "equity": 1017839.44,
-      "stock_val": 714594.3,
+      "equity": 1017839.43,
+      "stock_val": 714594.29,
       "short_cash": 300599.48,
       "withdraw_cash": 2645.66
     },
