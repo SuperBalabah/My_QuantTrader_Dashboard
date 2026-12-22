@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-21 21:52:49 (TST)",
+  "updated_at": "2026-12-22 20:37:26 (TST)",
   "market": "🇹🇼 純台股實戰量化交易系統 (100萬虛擬帳戶檔)",
   "status": "OPERATIONAL_VERIFIED",
   "window_mode_label": "🏆 實戰決策下單時段 (13:15 / 14:00)",
   "is_decision_window": true,
   "virtual_account_1m": {
     "start_date": "2026-08-03",
-    "start_date_label": "2026/08/03 啟動 (實戰第 141 天)",
+    "start_date_label": "2026/08/03 啟動 (實戰第 142 天)",
     "initial": 1000000.0,
-    "current_equity": 1030069.58,
-    "net_profit": 30069.58,
+    "current_equity": 1030120.35,
+    "net_profit": 30120.35,
     "roi": 3.01,
     "day1_fee": 598.5,
     "annualized_roi": 3.01,
     "mdd": -11.72,
     "sharpe_ratio": 0.54,
-    "sortino_ratio": 0.55,
+    "sortino_ratio": 0.56,
     "ann_calmar_ratio": 0.7,
     "cum_calmar_ratio": 1.38,
-    "defense_cash_total": 327164.72,
-    "withdraw_cash_pool": 25161.78,
+    "defense_cash_total": 327182.08,
+    "withdraw_cash_pool": 25164.79,
     "short_cash_base": 300000.0,
-    "short_cash_current": 302002.94,
-    "short_cash_interest": 2002.94,
+    "short_cash_current": 302017.29,
+    "short_cash_interest": 2017.29,
     "long_stock_val": 0.0,
-    "long_unspent_cash": 702904.86
+    "long_unspent_cash": 702938.27
   },
   "audited_in_sample_metrics": {
     "period": "2018-2024 (7年訓練集對照)",
@@ -41,8 +41,8 @@
       "symbol": "00713.TW",
       "name": "元大高息低波",
       "weight": "35%",
-      "entry_price": 59.68,
-      "price": 58.4,
+      "entry_price": 58.42,
+      "price": 58.0,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -57,7 +57,7 @@
       "name": "富邦台50",
       "weight": "25%",
       "entry_price": 228.81,
-      "price": 209.8,
+      "price": 203.55,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -72,7 +72,7 @@
       "name": "國泰高股息",
       "weight": "25%",
       "entry_price": 30.38,
-      "price": 28.27,
+      "price": 27.97,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -87,7 +87,7 @@
       "name": "台積電",
       "weight": "15%",
       "entry_price": 2355.24,
-      "price": 2195.0,
+      "price": 2145.0,
       "shares": 0,
       "value": 0.0,
       "unrealized_profit": 0.0,
@@ -108,675 +108,675 @@
     },
     {
       "date": "2026-08-04",
-      "equity": 994964.33,
-      "stock_val": 694950.07,
+      "equity": 994964.31,
+      "stock_val": 694950.05,
       "short_cash": 300014.26,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-05",
-      "equity": 1009094.93,
-      "stock_val": 709066.41,
+      "equity": 1009095.03,
+      "stock_val": 709066.51,
       "short_cash": 300028.52,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-06",
-      "equity": 1004420.29,
-      "stock_val": 704377.51,
+      "equity": 1004420.37,
+      "stock_val": 704377.59,
       "short_cash": 300042.78,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-07",
-      "equity": 1004395.97,
-      "stock_val": 704338.93,
+      "equity": 1004396.14,
+      "stock_val": 704339.1,
       "short_cash": 300057.04,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-10",
-      "equity": 1010356.41,
-      "stock_val": 710256.58,
+      "equity": 1010356.57,
+      "stock_val": 710256.74,
       "short_cash": 300099.83,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-11",
-      "equity": 1010748.03,
-      "stock_val": 710633.94,
+      "equity": 1010748.11,
+      "stock_val": 710634.01,
       "short_cash": 300114.09,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-12",
-      "equity": 1014009.78,
-      "stock_val": 713881.42,
+      "equity": 1014009.9,
+      "stock_val": 713881.54,
       "short_cash": 300128.36,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-13",
-      "equity": 1018518.96,
-      "stock_val": 718376.34,
+      "equity": 1018519.07,
+      "stock_val": 718376.44,
       "short_cash": 300142.63,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-14",
-      "equity": 1015548.72,
-      "stock_val": 715391.83,
+      "equity": 1015548.71,
+      "stock_val": 715391.81,
       "short_cash": 300156.89,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-17",
-      "equity": 1014812.16,
-      "stock_val": 714612.47,
+      "equity": 1014812.08,
+      "stock_val": 714612.38,
       "short_cash": 300199.69,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-18",
-      "equity": 1009445.6,
-      "stock_val": 709231.63,
+      "equity": 1009445.52,
+      "stock_val": 709231.56,
       "short_cash": 300213.96,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-19",
-      "equity": 1005545.15,
-      "stock_val": 705316.91,
+      "equity": 1005545.13,
+      "stock_val": 705316.89,
       "short_cash": 300228.23,
       "withdraw_cash": 0.0
     },
     {
       "date": "2026-08-20",
-      "equity": 1006484.25,
-      "stock_val": 704692.9,
+      "equity": 1006484.36,
+      "stock_val": 704693.01,
       "short_cash": 300242.5,
       "withdraw_cash": 1548.85
     },
     {
       "date": "2026-08-21",
-      "equity": 1010734.64,
-      "stock_val": 708928.94,
+      "equity": 1010734.88,
+      "stock_val": 708929.18,
       "short_cash": 300256.77,
       "withdraw_cash": 1548.93
     },
     {
       "date": "2026-08-24",
-      "equity": 1007843.43,
-      "stock_val": 705994.69,
+      "equity": 1007843.63,
+      "stock_val": 705994.89,
       "short_cash": 300299.59,
       "withdraw_cash": 1549.15
     },
     {
       "date": "2026-08-25",
-      "equity": 1007230.34,
-      "stock_val": 704273.33,
+      "equity": 1007230.61,
+      "stock_val": 704273.6,
       "short_cash": 300313.87,
       "withdraw_cash": 2643.14
     },
     {
       "date": "2026-08-26",
-      "equity": 1007917.33,
-      "stock_val": 704945.92,
+      "equity": 1007917.61,
+      "stock_val": 704946.2,
       "short_cash": 300328.14,
       "withdraw_cash": 2643.27
     },
     {
       "date": "2026-08-27",
-      "equity": 1007528.67,
-      "stock_val": 704542.86,
+      "equity": 1007528.92,
+      "stock_val": 704543.11,
       "short_cash": 300342.41,
       "withdraw_cash": 2643.39
     },
     {
       "date": "2026-08-28",
-      "equity": 1007795.92,
-      "stock_val": 704795.71,
+      "equity": 1007796.16,
+      "stock_val": 704795.95,
       "short_cash": 300356.69,
       "withdraw_cash": 2643.52
     },
     {
       "date": "2026-08-31",
-      "equity": 1008641.15,
-      "stock_val": 705597.73,
+      "equity": 1008641.51,
+      "stock_val": 705598.09,
       "short_cash": 300399.52,
       "withdraw_cash": 2643.9
     },
     {
       "date": "2026-09-01",
-      "equity": 1012012.67,
-      "stock_val": 708954.84,
+      "equity": 1012013.19,
+      "stock_val": 708955.37,
       "short_cash": 300413.8,
       "withdraw_cash": 2644.02
     },
     {
       "date": "2026-09-02",
-      "equity": 1011448.87,
-      "stock_val": 708376.64,
+      "equity": 1011449.56,
+      "stock_val": 708377.34,
       "short_cash": 300428.08,
       "withdraw_cash": 2644.15
     },
     {
       "date": "2026-09-03",
-      "equity": 1012905.29,
-      "stock_val": 709818.66,
+      "equity": 1012906.1,
+      "stock_val": 709819.47,
       "short_cash": 300442.36,
       "withdraw_cash": 2644.27
     },
     {
       "date": "2026-09-04",
-      "equity": 1015218.72,
-      "stock_val": 712117.68,
+      "equity": 1015219.64,
+      "stock_val": 712118.6,
       "short_cash": 300456.64,
       "withdraw_cash": 2644.4
     },
     {
       "date": "2026-09-07",
-      "equity": 1017498.38,
-      "stock_val": 714354.11,
+      "equity": 1017499.29,
+      "stock_val": 714355.03,
       "short_cash": 300499.49,
       "withdraw_cash": 2644.78
     },
     {
       "date": "2026-09-08",
-      "equity": 1018771.21,
-      "stock_val": 715612.54,
+      "equity": 1018772.22,
+      "stock_val": 715613.55,
       "short_cash": 300513.77,
       "withdraw_cash": 2644.9
     },
     {
       "date": "2026-09-09",
-      "equity": 1018583.7,
-      "stock_val": 715410.62,
+      "equity": 1018584.71,
+      "stock_val": 715411.63,
       "short_cash": 300528.05,
       "withdraw_cash": 2645.03
     },
     {
       "date": "2026-09-10",
-      "equity": 1017958.93,
-      "stock_val": 714771.44,
+      "equity": 1017959.94,
+      "stock_val": 714772.45,
       "short_cash": 300542.34,
       "withdraw_cash": 2645.15
     },
     {
       "date": "2026-09-11",
-      "equity": 1017045.46,
-      "stock_val": 713843.56,
+      "equity": 1017046.52,
+      "stock_val": 713844.62,
       "short_cash": 300556.62,
       "withdraw_cash": 2645.28
     },
     {
       "date": "2026-09-14",
-      "equity": 1017838.17,
-      "stock_val": 714593.03,
+      "equity": 1017839.44,
+      "stock_val": 714594.3,
       "short_cash": 300599.48,
       "withdraw_cash": 2645.66
     },
     {
       "date": "2026-09-15",
-      "equity": 1017685.73,
-      "stock_val": 714426.18,
+      "equity": 1017686.95,
+      "stock_val": 714427.4,
       "short_cash": 300613.77,
       "withdraw_cash": 2645.78
     },
     {
       "date": "2026-09-16",
-      "equity": 1018407.92,
-      "stock_val": 715133.95,
+      "equity": 1018409.19,
+      "stock_val": 715135.22,
       "short_cash": 300628.06,
       "withdraw_cash": 2645.91
     },
     {
       "date": "2026-09-17",
-      "equity": 1022624.72,
-      "stock_val": 719336.34,
+      "equity": 1022626.2,
+      "stock_val": 719337.81,
       "short_cash": 300642.35,
       "withdraw_cash": 2646.03
     },
     {
       "date": "2026-09-18",
-      "equity": 1024794.12,
-      "stock_val": 721491.32,
+      "equity": 1024795.66,
+      "stock_val": 721492.86,
       "short_cash": 300656.64,
       "withdraw_cash": 2646.16
     },
     {
       "date": "2026-09-21",
-      "equity": 1025354.53,
-      "stock_val": 722008.48,
+      "equity": 1025356.02,
+      "stock_val": 722009.97,
       "short_cash": 300699.51,
       "withdraw_cash": 2646.54
     },
     {
       "date": "2026-09-22",
-      "equity": 1024303.53,
-      "stock_val": 720943.06,
+      "equity": 1024305.0,
+      "stock_val": 720944.53,
       "short_cash": 300713.81,
       "withdraw_cash": 2646.66
     },
     {
       "date": "2026-09-23",
-      "equity": 1025883.82,
-      "stock_val": 722508.93,
+      "equity": 1025885.28,
+      "stock_val": 722510.39,
       "short_cash": 300728.1,
       "withdraw_cash": 2646.79
     },
     {
       "date": "2026-09-24",
-      "equity": 1022973.14,
-      "stock_val": 719583.83,
+      "equity": 1022974.43,
+      "stock_val": 719585.12,
       "short_cash": 300742.39,
       "withdraw_cash": 2646.91
     },
     {
       "date": "2026-09-29",
-      "equity": 1021898.58,
-      "stock_val": 718437.16,
+      "equity": 1021899.75,
+      "stock_val": 718438.33,
       "short_cash": 300813.87,
       "withdraw_cash": 2647.54
     },
     {
       "date": "2026-09-30",
-      "equity": 1022559.1,
-      "stock_val": 719083.25,
+      "equity": 1022560.29,
+      "stock_val": 719084.45,
       "short_cash": 300828.17,
       "withdraw_cash": 2647.67
     },
     {
       "date": "2026-10-01",
-      "equity": 1023290.74,
-      "stock_val": 719800.48,
+      "equity": 1023291.88,
+      "stock_val": 719801.62,
       "short_cash": 300842.47,
       "withdraw_cash": 2647.79
     },
     {
       "date": "2026-10-02",
-      "equity": 1022268.21,
-      "stock_val": 718763.52,
+      "equity": 1022269.3,
+      "stock_val": 718764.6,
       "short_cash": 300856.77,
       "withdraw_cash": 2647.92
     },
     {
       "date": "2026-10-05",
-      "equity": 1026265.93,
-      "stock_val": 722717.96,
+      "equity": 1026267.07,
+      "stock_val": 722719.1,
       "short_cash": 300899.67,
       "withdraw_cash": 2648.3
     },
     {
       "date": "2026-10-06",
-      "equity": 1027145.74,
-      "stock_val": 723583.34,
+      "equity": 1027146.92,
+      "stock_val": 723584.52,
       "short_cash": 300913.98,
       "withdraw_cash": 2648.42
     },
     {
       "date": "2026-10-07",
-      "equity": 1028407.2,
-      "stock_val": 724830.37,
+      "equity": 1028408.48,
+      "stock_val": 724831.65,
       "short_cash": 300928.28,
       "withdraw_cash": 2648.55
     },
     {
       "date": "2026-10-08",
-      "equity": 1026903.46,
-      "stock_val": 723312.2,
+      "equity": 1026904.74,
+      "stock_val": 723313.48,
       "short_cash": 300942.58,
       "withdraw_cash": 2648.68
     },
     {
       "date": "2026-10-12",
-      "equity": 1028024.92,
-      "stock_val": 724375.94,
+      "equity": 1028026.34,
+      "stock_val": 724377.36,
       "short_cash": 300999.8,
       "withdraw_cash": 2649.18
     },
     {
       "date": "2026-10-13",
-      "equity": 1028323.95,
-      "stock_val": 724660.53,
+      "equity": 1028325.59,
+      "stock_val": 724662.17,
       "short_cash": 301014.11,
       "withdraw_cash": 2649.31
     },
     {
       "date": "2026-10-14",
-      "equity": 1030815.75,
-      "stock_val": 727137.9,
+      "equity": 1030817.61,
+      "stock_val": 727139.76,
       "short_cash": 301028.42,
       "withdraw_cash": 2649.43
     },
     {
       "date": "2026-10-15",
-      "equity": 1030238.65,
-      "stock_val": 724543.04,
+      "equity": 1030240.8,
+      "stock_val": 724545.19,
       "short_cash": 301042.73,
       "withdraw_cash": 4652.88
     },
     {
       "date": "2026-10-16",
-      "equity": 1031505.17,
-      "stock_val": 725795.03,
+      "equity": 1031507.41,
+      "stock_val": 725797.27,
       "short_cash": 301057.04,
       "withdraw_cash": 4653.1
     },
     {
       "date": "2026-10-19",
-      "equity": 1030383.47,
-      "stock_val": 724629.73,
+      "equity": 1030385.61,
+      "stock_val": 724631.87,
       "short_cash": 301099.97,
       "withdraw_cash": 4653.77
     },
     {
       "date": "2026-10-20",
-      "equity": 1027754.02,
-      "stock_val": 721985.75,
+      "equity": 1027755.9,
+      "stock_val": 721987.63,
       "short_cash": 301114.28,
       "withdraw_cash": 4653.99
     },
     {
       "date": "2026-10-21",
-      "equity": 1029635.7,
-      "stock_val": 723852.9,
+      "equity": 1029637.75,
+      "stock_val": 723854.95,
       "short_cash": 301128.59,
       "withdraw_cash": 4654.21
     },
     {
       "date": "2026-10-22",
-      "equity": 1032132.5,
-      "stock_val": 726335.17,
+      "equity": 1032134.79,
+      "stock_val": 726337.45,
       "short_cash": 301142.9,
       "withdraw_cash": 4654.43
     },
     {
       "date": "2026-10-23",
-      "equity": 1032168.72,
-      "stock_val": 726356.85,
+      "equity": 1032171.0,
+      "stock_val": 726359.13,
       "short_cash": 301157.22,
       "withdraw_cash": 4654.65
     },
     {
       "date": "2026-10-27",
-      "equity": 1034159.02,
-      "stock_val": 728289.01,
+      "equity": 1034161.46,
+      "stock_val": 728291.44,
       "short_cash": 301214.48,
       "withdraw_cash": 4655.54
     },
     {
       "date": "2026-10-28",
-      "equity": 1032349.81,
-      "stock_val": 726465.25,
+      "equity": 1032352.09,
+      "stock_val": 726467.53,
       "short_cash": 301228.8,
       "withdraw_cash": 4655.76
     },
     {
       "date": "2026-10-29",
-      "equity": 1032591.06,
-      "stock_val": 726691.97,
+      "equity": 1032593.35,
+      "stock_val": 726694.25,
       "short_cash": 301243.11,
       "withdraw_cash": 4655.98
     },
     {
       "date": "2026-10-30",
-      "equity": 1031602.04,
-      "stock_val": 725688.4,
+      "equity": 1031604.23,
+      "stock_val": 725690.59,
       "short_cash": 301257.43,
       "withdraw_cash": 4656.2
     },
     {
       "date": "2026-11-02",
-      "equity": 1031300.63,
-      "stock_val": 725343.37,
+      "equity": 1031302.77,
+      "stock_val": 725345.51,
       "short_cash": 301300.39,
       "withdraw_cash": 4656.87
     },
     {
       "date": "2026-11-03",
-      "equity": 1027722.19,
+      "equity": 1027724.0,
       "stock_val": 701303.04,
       "short_cash": 301314.71,
-      "withdraw_cash": 25104.44
+      "withdraw_cash": 25106.25
     },
     {
       "date": "2026-11-04",
-      "equity": 1027771.04,
+      "equity": 1027772.85,
       "stock_val": 701336.37,
       "short_cash": 301329.04,
-      "withdraw_cash": 25105.64
+      "withdraw_cash": 25107.44
     },
     {
       "date": "2026-11-05",
-      "equity": 1027819.89,
+      "equity": 1027821.7,
       "stock_val": 701369.71,
       "short_cash": 301343.36,
-      "withdraw_cash": 25106.83
+      "withdraw_cash": 25108.64
     },
     {
       "date": "2026-11-06",
-      "equity": 1027868.75,
+      "equity": 1027870.56,
       "stock_val": 701403.04,
       "short_cash": 301357.68,
-      "withdraw_cash": 25108.02
+      "withdraw_cash": 25109.83
     },
     {
       "date": "2026-11-09",
-      "equity": 1028015.32,
+      "equity": 1028017.13,
       "stock_val": 701503.06,
       "short_cash": 301400.66,
-      "withdraw_cash": 25111.6
+      "withdraw_cash": 25113.41
     },
     {
       "date": "2026-11-10",
-      "equity": 1028064.19,
+      "equity": 1028066.0,
       "stock_val": 701536.41,
       "short_cash": 301414.98,
-      "withdraw_cash": 25112.8
+      "withdraw_cash": 25114.6
     },
     {
       "date": "2026-11-11",
-      "equity": 1028113.05,
+      "equity": 1028114.86,
       "stock_val": 701569.75,
       "short_cash": 301429.31,
-      "withdraw_cash": 25113.99
+      "withdraw_cash": 25115.8
     },
     {
       "date": "2026-11-12",
-      "equity": 1028161.92,
+      "equity": 1028163.73,
       "stock_val": 701603.1,
       "short_cash": 301443.64,
-      "withdraw_cash": 25115.18
+      "withdraw_cash": 25116.99
     },
     {
       "date": "2026-11-13",
-      "equity": 1028210.79,
+      "equity": 1028212.6,
       "stock_val": 701636.45,
       "short_cash": 301457.97,
-      "withdraw_cash": 25116.38
+      "withdraw_cash": 25118.19
     },
     {
       "date": "2026-11-16",
-      "equity": 1028357.42,
+      "equity": 1028359.22,
       "stock_val": 701736.5,
       "short_cash": 301500.95,
-      "withdraw_cash": 25119.96
+      "withdraw_cash": 25121.77
     },
     {
       "date": "2026-11-17",
-      "equity": 1028406.3,
+      "equity": 1028408.1,
       "stock_val": 701769.86,
       "short_cash": 301515.28,
-      "withdraw_cash": 25121.15
+      "withdraw_cash": 25122.96
     },
     {
       "date": "2026-11-18",
-      "equity": 1028455.18,
+      "equity": 1028456.99,
       "stock_val": 701803.21,
       "short_cash": 301529.62,
-      "withdraw_cash": 25122.35
+      "withdraw_cash": 25124.16
     },
     {
       "date": "2026-11-19",
-      "equity": 1028504.06,
+      "equity": 1028505.87,
       "stock_val": 701836.57,
       "short_cash": 301543.95,
-      "withdraw_cash": 25123.54
+      "withdraw_cash": 25125.35
     },
     {
       "date": "2026-11-20",
-      "equity": 1028552.95,
+      "equity": 1028554.76,
       "stock_val": 701869.93,
       "short_cash": 301558.28,
-      "withdraw_cash": 25124.74
+      "withdraw_cash": 25126.54
     },
     {
       "date": "2026-11-23",
-      "equity": 1028699.62,
+      "equity": 1028701.43,
       "stock_val": 701970.02,
       "short_cash": 301601.28,
-      "withdraw_cash": 25128.32
+      "withdraw_cash": 25130.13
     },
     {
       "date": "2026-11-24",
-      "equity": 1028748.52,
+      "equity": 1028750.33,
       "stock_val": 702003.38,
       "short_cash": 301615.62,
-      "withdraw_cash": 25129.51
+      "withdraw_cash": 25131.32
     },
     {
       "date": "2026-11-25",
-      "equity": 1028797.41,
+      "equity": 1028799.22,
       "stock_val": 702036.75,
       "short_cash": 301629.96,
-      "withdraw_cash": 25130.71
+      "withdraw_cash": 25132.52
     },
     {
       "date": "2026-11-26",
-      "equity": 1028846.32,
+      "equity": 1028848.12,
       "stock_val": 702070.12,
       "short_cash": 301644.29,
-      "withdraw_cash": 25131.9
+      "withdraw_cash": 25133.71
     },
     {
       "date": "2026-11-27",
-      "equity": 1028895.22,
+      "equity": 1028897.03,
       "stock_val": 702103.49,
       "short_cash": 301658.63,
-      "withdraw_cash": 25133.1
+      "withdraw_cash": 25134.91
     },
     {
       "date": "2026-11-30",
-      "equity": 1029041.94,
+      "equity": 1029043.75,
       "stock_val": 702203.61,
       "short_cash": 301701.65,
-      "withdraw_cash": 25136.68
+      "withdraw_cash": 25138.49
     },
     {
       "date": "2026-12-01",
-      "equity": 1029090.85,
+      "equity": 1029092.66,
       "stock_val": 702236.99,
       "short_cash": 301715.99,
-      "withdraw_cash": 25137.88
+      "withdraw_cash": 25139.69
     },
     {
       "date": "2026-12-02",
-      "equity": 1029139.77,
+      "equity": 1029141.58,
       "stock_val": 702270.37,
       "short_cash": 301730.33,
-      "withdraw_cash": 25139.07
+      "withdraw_cash": 25140.88
     },
     {
       "date": "2026-12-03",
-      "equity": 1029188.68,
+      "equity": 1029190.49,
       "stock_val": 702303.75,
       "short_cash": 301744.67,
-      "withdraw_cash": 25140.26
+      "withdraw_cash": 25142.08
     },
     {
       "date": "2026-12-04",
-      "equity": 1029237.6,
+      "equity": 1029239.41,
       "stock_val": 702337.13,
       "short_cash": 301759.01,
-      "withdraw_cash": 25141.46
+      "withdraw_cash": 25143.27
     },
     {
       "date": "2026-12-07",
-      "equity": 1029384.37,
+      "equity": 1029386.18,
       "stock_val": 702437.28,
       "short_cash": 301802.04,
-      "withdraw_cash": 25145.05
+      "withdraw_cash": 25146.86
     },
     {
       "date": "2026-12-08",
-      "equity": 1029433.3,
+      "equity": 1029435.11,
       "stock_val": 702470.67,
       "short_cash": 301816.39,
-      "withdraw_cash": 25146.24
+      "withdraw_cash": 25148.05
     },
     {
       "date": "2026-12-09",
-      "equity": 1029482.23,
+      "equity": 1029484.04,
       "stock_val": 702504.06,
       "short_cash": 301830.74,
-      "withdraw_cash": 25147.44
+      "withdraw_cash": 25149.25
     },
     {
       "date": "2026-12-10",
-      "equity": 1029531.17,
+      "equity": 1029532.98,
       "stock_val": 702537.45,
       "short_cash": 301845.08,
-      "withdraw_cash": 25148.63
+      "withdraw_cash": 25150.44
     },
     {
       "date": "2026-12-11",
-      "equity": 1029580.1,
+      "equity": 1029581.91,
       "stock_val": 702570.85,
       "short_cash": 301859.43,
-      "withdraw_cash": 25149.83
+      "withdraw_cash": 25151.64
     },
     {
       "date": "2026-12-14",
-      "equity": 1029726.92,
+      "equity": 1029728.73,
       "stock_val": 702671.03,
       "short_cash": 301902.47,
-      "withdraw_cash": 25153.41
+      "withdraw_cash": 25155.22
     },
     {
       "date": "2026-12-15",
-      "equity": 1029775.87,
+      "equity": 1029777.68,
       "stock_val": 702704.43,
       "short_cash": 301916.82,
-      "withdraw_cash": 25154.61
+      "withdraw_cash": 25156.42
     },
     {
       "date": "2026-12-16",
-      "equity": 1029824.81,
+      "equity": 1029826.62,
       "stock_val": 702737.83,
       "short_cash": 301931.18,
-      "withdraw_cash": 25155.8
+      "withdraw_cash": 25157.62
     },
     {
       "date": "2026-12-17",
-      "equity": 1029873.76,
+      "equity": 1029875.57,
       "stock_val": 702771.24,
       "short_cash": 301945.53,
-      "withdraw_cash": 25157.0
+      "withdraw_cash": 25158.81
     },
     {
       "date": "2026-12-18",
-      "equity": 1029922.71,
+      "equity": 1029924.52,
       "stock_val": 702804.64,
       "short_cash": 301959.88,
-      "withdraw_cash": 25158.2
+      "withdraw_cash": 25160.01
     },
     {
-      "date": "2026-12-21",
-      "equity": 1030069.58,
-      "stock_val": 702904.86,
-      "short_cash": 302002.94,
-      "withdraw_cash": 25161.78
+      "date": "2026-12-22",
+      "equity": 1030120.35,
+      "stock_val": 702938.27,
+      "short_cash": 302017.29,
+      "withdraw_cash": 25164.79
     }
   ],
   "recent_trades": [
@@ -785,10 +785,10 @@
       "symbol": "00713.TW",
       "name": "元大高息低波",
       "type": "BUY",
-      "price": 59.68,
-      "shares": 4101,
-      "amount": 244963.73,
-      "reason": "首日定稿建倉 (買入 4101 股 / 手續費 NT$ 209.5)"
+      "price": 58.42,
+      "shares": 4190,
+      "amount": 244986.34,
+      "reason": "首日定稿建倉 (買入 4190 股 / 手續費 NT$ 209.5)"
     },
     {
       "date": "2026-08-03",
@@ -855,10 +855,10 @@
       "symbol": "00713.TW",
       "name": "元大高息低波",
       "type": "SELL",
-      "price": 64.84,
-      "shares": 4101,
-      "amount": 265410.92,
-      "reason": "ATR動態止損觸發 (出場單價 NT$ 64.84)"
+      "price": 63.47,
+      "shares": 4190,
+      "amount": 265435.45,
+      "reason": "ATR動態止損觸發 (出場單價 NT$ 63.47)"
     }
   ]
 }
